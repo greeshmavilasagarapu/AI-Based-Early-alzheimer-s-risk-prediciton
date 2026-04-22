@@ -3,7 +3,7 @@ Project Execution Link URL
     URL:https:https://app-9g242jdod6v5.appmedo.com/
 
 ## Project Info
-Alzheimer’s disease is a progressive brain disorder. Early detection of cognitive decline can help with monitoring and intervention. This project suggests an AI-based web system that predicts the risk of Alzheimer’s by using non-invasive and remotely accessible data. 
+Alzheimer’s disease is a progressive brain disorder. Early detection of cognitive decline can help with monitoring and intervention. This project suggests an AI-based web system that predicts the risk of Alzheimer’s by using non-invasive and remotely accessible data. The system combines cognitive assessment tests , speech and text analysis , and optional life style information to look at behaviour and language patterns linked to early cognitive impairment.
 ## Project Directory
 
 ```
