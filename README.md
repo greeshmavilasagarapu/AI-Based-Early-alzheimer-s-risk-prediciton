@@ -1,11 +1,9 @@
-# Welcome to Your Miaoda Project
-Miaoda Application Link URL
-    URL:https://medo.dev/projects/app-9g242jdod6v5
 
-# Welcome to Your Miaoda Project
+Project Execution Link URL
+    URL:https:https://app-9g242jdod6v5.appmedo.com/
 
 ## Project Info
-
+Alzheimer’s disease is a progressive brain disorder. Early detection of cognitive decline can help with monitoring and intervention. This project suggests an AI-based web system that predicts the risk of Alzheimer’s by using non-invasive and remotely accessible data. 
 ## Project Directory
 
 ```
@@ -90,6 +88,3 @@ Alternatively, use the official installer: Visit the Node.js official website. D
 
 Configure environment variables and install relevant dependencies.If you need to use a database, please use the official version of Supabase.
 
-## Learn More
-
-You can also check the help documentation: Download and Building the app（ [https://intl.cloud.baidu.com/en/doc/MIAODA/s/download-and-building-the-app-en](https://intl.cloud.baidu.com/en/doc/MIAODA/s/download-and-building-the-app-en)）to learn more detailed content.
